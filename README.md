@@ -1,10 +1,9 @@
 <p align="center">
-  <h2 align="center">SatoshiMota</h2>
-  https://gist.github.com/SatoshiMota
+  <h4 align="center">https://gist.github.com/SatoshiMota</h4>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Crypto+Development+₿&font=Fira%20Code&center=true&width=380&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Crypto,+Arch+Linux&font=Fira%20Code&center=true&width=380&height=50">
 </p>
 
 <h2>Languages</h2>
